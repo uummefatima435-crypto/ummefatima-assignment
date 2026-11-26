@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VÉRONA | The Art of Fragrance</title>
+    <meta name="description"
+        content="VÉRONA - The Art of Fragrance. Luxury perfumes crafted for personality, emotion and timeless elegance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <h1 class="preloader-brand">V É R O N A</h1>
+            <p class="preloader-tag">THE ART OF FRAGRANCE</p>
+            <div class="preloader-line"><span></span></div>
+        </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+        <nav class="navbar navbar-expand-lg verona-nav">
+            <div class="container">
+                <a class="navbar-brand" href="#home">
+                    <span class="logo-word">VÉRONA</span>
+                    <span class="logo-tag">THE ART OF FRAGRANCE</span>
+                </a>
+                <div class="nav-right order-lg-3">
+                    <button class="bag-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer"
+                        aria-label="Open shopping bag">
+                        <i class="bi bi-bag"></i>
+                        <span class="bag-count" id="cartCount">0</span>
+                    </button>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#collection">Collection</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#fragrance">Fragrance</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <img class="hero-bg"
+                src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1920&q=80"
+                alt="">
+            <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto">
+                <source src="hero-video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <p class="hero-kicker fade-in d1">Maison de Parfum</p>
+                <h2 class="hero-title fade-in d2">VÉRONA</h2>
+                <p class="hero-sub fade-in d3">THE ART OF FRAGRANCE</p>
+                <p class="hero-quote fade-in d4">"Where Every Scent Tells A Story"</p>
+                <div class="hero-buttons fade-in d5">
+                    <a href="#collection" class="btn-gold">Discover Collection</a>
+                    <a href="#about" class="btn-line">Explore More</a>
+                </div>
+            </div>
+            <a href="#essence" class="scroll-down" aria-label="Scroll down"><span>Scroll</span><i
+                    class="bi bi-chevron-compact-down"></i></a>
+        </section>
+
+        <section class="section essence" id="essence">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 order-lg-2 reveal from-right">
+                        <div class="frame">
+                            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=80"
+                                alt="Editorial perfume bottles" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1 reveal from-left">
+                        <p class="eyebrow">Our Philosophy</p>
+                        <h2 class="title">THE ESSENCE OF ELEGANCE</h2>
+                        <span class="rule"></span>
+                        <p class="lead-serif">"At VÉRONA, fragrance is more than a scent. It is an expression of
+                            personality, emotion, and timeless elegance."</p>
+                        <p class="body-text">Discover carefully curated fragrances designed to leave an unforgettable
+                            impression. Each composition is built around rare ingredients, patient maceration and a
+                            simple belief: the right scent becomes part of who you are.</p>
+                        <div class="stat-row">
+                            <div><strong>12</strong><span>Signature Scents</span></div>
+                            <div><strong>98%</strong><span>Natural Origin Oils</span></div>
+                            <div><strong>24h</strong><span>Lasting Trail</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section collection" id="collection">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">The Selection</p>
+                    <h2 class="title">OUR EXCLUSIVE COLLECTION</h2>
+                    <span class="rule center"></span>
+                </div>
+                <div class="filters reveal" id="filters" role="tablist" aria-label="Filter fragrances">
+                    <button type="button" class="filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="filter-btn" data-filter="men">Men</button>
+                    <button type="button" class="filter-btn" data-filter="women">Women</button>
+                    <button type="button" class="filter-btn" data-filter="unisex">Unisex</button>
+                </div>
+                <p class="filter-empty" id="filterEmpty" hidden>No fragrances in this selection yet.</p>
+                <div class="row g-4" id="productGrid">
+                    <div class="col-sm-6 col-lg-4 product reveal" data-id="v1" data-name="VÉRONA NOIR"
+                        data-category="Woody & Intense" data-gender="men" data-price="8500" data-rating="5"
+                        data-notes="Black Pepper, Cedarwood, Dark Leather, Vetiver"
+                        data-desc="A deep, commanding fragrance of dark woods and smoked leather. Intense, confident and built to be remembered.">
+                        <article class="card-product">
+                            <div class="media"><img
+                                    src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80"
+                                    alt="VÉRONA NOIR" loading="lazy"><span class="badge-tag">Bestseller</span>
+                                <button type="button" class="quick-btn" aria-label="Quick view VÉRONA NOIR"><i
+                                        class="bi bi-eye"></i> Quick View</button>
+                            </div>
+                            <div class="info">
+                                <p class="cat">Woody &amp; Intense</p>
+                                <h3>VÉRONA NOIR</h3>
+                                <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i></div>
+                                <p class="price">Rs. 8,500</p>
+                                <button type="button" class="btn-cart">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4 product reveal" data-id="v2" data-name="GOLDEN ELIXIR"
+                        data-category="Oriental & Warm" data-gender="unisex" data-price="9200" data-rating="5"
+                        data-notes="Saffron, Amber, Honey, Sandalwood"
+                        data-desc="Liquid gold in a bottle. Saffron and honeyed amber melt into creamy sandalwood for a warm, radiant signature.">
+                        <article class="card-product">
+                            <div class="media"><img
+                                    src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80"
+                                    alt="GOLDEN ELIXIR" loading="lazy"><span class="badge-tag">Signature</span>
+                                <button type="button" class="quick-btn" aria-label="Quick view GOLDEN ELIXIR"><i
+                                        class="bi bi-eye"></i> Quick View</button>
+                            </div>
+                            <div class="info">
+                                <p class="cat">Oriental &amp; Warm</p>
+                                <h3>GOLDEN ELIXIR</h3>
+                                <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i></div>
+                                <p class="price">Rs. 9,200</p>
+                                <button type="button" class="btn-cart">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4 product reveal" data-id="v3" data-name="ROSE ÉTERNELLE"
+                        data-category="Floral & Romantic" data-gender="women" data-price="7800" data-rating="4.5"
+                        data-notes="Damask Rose, Peony, Lychee, White Musk"
+                        data-desc="A timeless bouquet of Damask rose and peony, softened by lychee and a veil of white musk.">
+                        <article class="card-product">
+                            <div class="media"><img
+                                    src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=800&q=80"
+                                    alt="ROSE ÉTERNELLE" loading="lazy">
+                                <button type="button" class="quick-btn" aria-label="Quick view ROSE ÉTERNELLE"><i
+                                        class="bi bi-eye"></i> Quick View</button>
+                            </div>
+                            <div class="info">
+                                <p class="cat">Floral &amp; Romantic</p>
+                                <h3>ROSE ÉTERNELLE</h3>
+                                <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i></div>
+                                <p class="price">Rs. 7,800</p>
+                                <button type="button" class="btn-cart">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4 product reveal" data-id="v4" data-name="OUD ROYALE"
+                        data-category="Rich & Mysterious" data-gender="men" data-price="10500" data-rating="5"
+                        data-notes="Aged Oud, Incense, Patchouli, Dark Amber"
+                        data-desc="Aged oud and curling incense over dark amber. A rich and mysterious fragrance with royal presence.">
+                        <article class="card-product">
+                            <div class="media"><img
+                                    src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=800&q=80"
+                                    alt="OUD ROYALE" loading="lazy"><span class="badge-tag">Limited</span>
+                                <button type="button" class="quick-btn" aria-label="Quick view OUD ROYALE"><i
+                                        class="bi bi-eye"></i> Quick View</button>
+                            </div>
+                            <div class="info">
+                                <p class="cat">Rich &amp; Mysterious</p>
+                                <h3>OUD ROYALE</h3>
+                                <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i></div>
+                                <p class="price">Rs. 10,500</p>
+                                <button type="button" class="btn-cart">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4 product reveal" data-id="v5" data-name="AMBER BLOOM"
+                        data-category="Sweet & Elegant" data-gender="women" data-price="8000" data-rating="4"
+                        data-notes="Amber, Orange Blossom, Vanilla, Tonka Bean"
+                        data-desc="Sweet orange blossom wrapped in glowing amber and soft vanilla. Elegant, warm and endlessly wearable.">
+                        <article class="card-product">
+                            <div class="media"><img
+                                    src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?auto=format&fit=crop&w=800&q=80"
+                                    alt="AMBER BLOOM" loading="lazy">
+                                <button type="button" class="quick-btn" aria-label="Quick view AMBER BLOOM"><i
+                                        class="bi bi-eye"></i> Quick View</button>
+                            </div>
+                            <div class="info">
+                                <p class="cat">Sweet &amp; Elegant</p>
+                                <h3>AMBER BLOOM</h3>
+                                <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i></div>
+                                <p class="price">Rs. 8,000</p>
+                                <button type="button" class="btn-cart">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg-4 product reveal" data-id="v6" data-name="MIDNIGHT VEIL"
+                        data-category="Deep & Sophisticated" data-gender="unisex" data-price="9500" data-rating="4.5"
+                        data-notes="Black Orchid, Plum, Iris, Smoked Vanilla"
+                        data-desc="Black orchid and dark plum drift over smoked vanilla. Deep, sophisticated and made for after dark.">
+                        <article class="card-product">
+                            <div class="media"><img
+                                    src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=800&q=80"
+                                    alt="MIDNIGHT VEIL" loading="lazy"><span class="badge-tag">New</span>
+                                <button type="button" class="quick-btn" aria-label="Quick view MIDNIGHT VEIL"><i
+                                        class="bi bi-eye"></i> Quick View</button>
+                            </div>
+                            <div class="info">
+                                <p class="cat">Deep &amp; Sophisticated</p>
+                                <h3>MIDNIGHT VEIL</h3>
+                                <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i></div>
+                                <p class="price">Rs. 9,500</p>
+                                <button type="button" class="btn-cart">Add to Cart</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-section" id="fragrance">
+            <div class="video-wrap" id="videoWrap">
+                <img class="video-poster" id="videoPoster"
+                    src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=1920&q=80"
+                    alt="">
+                <video class="brand-video" id="brandVideo" preload="metadata" playsinline>
+                    <source src="brand-video.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay" id="videoOverlay"></div>
+                <div class="container video-content" id="videoContent">
+                    <p class="eyebrow light">The Craft</p>
+                    <h2 class="title light">EXPERIENCE THE ART OF PERFUMERY</h2>
+                    <p class="video-text">Discover the beauty behind every drop.</p>
+                    <button type="button" class="play-btn" id="playBtn" aria-label="Play video"><i
+                            class="bi bi-play-fill"></i></button>
+                    <p class="video-note" id="videoNote" role="status"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section why" id="why">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">The VÉRONA Standard</p>
+                    <h2 class="title">WHY CHOOSE VÉRONA</h2>
+                    <span class="rule center"></span>
+                </div>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3 reveal">
+                        <div class="feature"><i class="bi bi-flower2"></i>
+                            <h3>PREMIUM INGREDIENTS</h3>
+                            <p>Rare oils and absolutes sourced from the world's finest growers.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 reveal">
+                        <div class="feature"><i class="bi bi-hourglass-split"></i>
+                            <h3>LONG-LASTING FRAGRANCE</h3>
+                            <p>High concentration formulas that stay with you from morning to midnight.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 reveal">
+                        <div class="feature"><i class="bi bi-gem"></i>
+                            <h3>EXCLUSIVE COLLECTIONS</h3>
+                            <p>Small-batch creations you will not find on every shelf.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3 reveal">
+                        <div class="feature"><i class="bi bi-gift"></i>
+                            <h3>LUXURY EXPERIENCE</h3>
+                            <p>Hand-finished packaging and personal service with every order.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section story" id="about">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7 reveal from-left">
+                        <div class="story-image">
+                            <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=1200&q=80"
+                                alt="VÉRONA perfume atelier" loading="lazy">
+                            <div class="story-seal"><span>EST.</span><strong>2011</strong></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 reveal from-right">
+                        <p class="eyebrow">Heritage</p>
+                        <h2 class="title">OUR STORY</h2>
+                        <span class="rule"></span>
+                        <p class="body-text">VÉRONA began in a small atelier with a single idea: a perfume should feel
+                            like a memory you have not lived yet. Over more than a decade, our perfumers have blended
+                            rare woods, florals and resins into fragrances that carry emotion as much as scent.</p>
+                        <p class="body-text">Every bottle is composed in small batches, rested for weeks and finished by
+                            hand. The result is a collection made for people who value craft, restraint and lasting
+                            impressions.</p>
+                        <a href="#contact" class="btn-dark" id="storyBtn">Discover Our Story</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reviews" id="reviews">
+            <div class="container">
+                <div class="section-head reveal light">
+                    <p class="eyebrow">Testimonials</p>
+                    <h2 class="title">THE WORD OF FRAGRANCE LOVERS</h2>
+                    <span class="rule center"></span>
+                </div>
+                <div class="reveal">
+                    <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="review">
+                                    <span class="avatar">AK</span>
+                                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i></div>
+                                    <p class="review-text">"Golden Elixir is unlike anything I have worn. Warm, rich and
+                                        it lasted through an entire wedding day. The packaging felt like opening
+                                        jewellery."</p>
+                                    <p class="reviewer">Ayesha Khan <span>Lahore</span></p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="review">
+                                    <span class="avatar">HR</span>
+                                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i></div>
+                                    <p class="review-text">"Oud Royale has real depth without being heavy. People ask me
+                                        what I am wearing every single time. Worth every rupee."</p>
+                                    <p class="reviewer">Hamza Raza <span>Karachi</span></p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="review">
+                                    <span class="avatar">SM</span>
+                                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-half"></i></div>
+                                    <p class="review-text">"Rose Éternelle is soft, romantic and never overpowering. I
+                                        gifted it to my sister and now she wants the whole collection."</p>
+                                    <p class="reviewer">Sana Malik <span>Islamabad</span></p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="review">
+                                    <span class="avatar">ZA</span>
+                                    <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i></div>
+                                    <p class="review-text">"Midnight Veil is my evening signature now. Elegant,
+                                        mysterious and the delivery was fast and beautifully wrapped."</p>
+                                    <p class="reviewer">Zain Ahmed <span>Faisalabad</span></p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel"
+                            data-bs-slide="prev" aria-label="Previous review"><i
+                                class="bi bi-chevron-left"></i></button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel"
+                            data-bs-slide="next" aria-label="Next review"><i class="bi bi-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter" id="newsletter">
+            <div class="container">
+                <div class="newsletter-box reveal">
+                    <p class="eyebrow dark">Private List</p>
+                    <h2 class="title">A WORLD OF FRAGRANCE, DELIVERED.</h2>
+                    <p class="body-text">Be the first to discover our exclusive fragrances and special collections.</p>
+                    <form class="newsletter-form" id="newsletterForm" novalidate>
+                        <input type="email" id="newsletterEmail" placeholder="Your email address"
+                            aria-label="Email address" autocomplete="email">
+                        <button type="submit" class="btn-dark">Subscribe</button>
+                    </form>
+                    <p class="form-feedback" id="newsletterMsg" role="status"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Get in Touch</p>
+                    <h2 class="title">CONTACT US</h2>
+                    <span class="rule center"></span>
+                </div>
+                <div class="row g-5">
+                    <div class="col-lg-4 reveal from-left">
+                        <ul class="contact-list">
+                            <li><i class="bi bi-geo-alt"></i>
+                                <div><strong>Atelier</strong><span>24 Gulberg Boulevard, Lahore</span></div>
+                            </li>
+                            <li><i class="bi bi-telephone"></i>
+                                <div><strong>Phone</strong><span>+92 300 000 0000</span></div>
+                            </li>
+                            <li><i class="bi bi-envelope"></i>
+                                <div><strong>Email</strong><span>hello@verona.example</span></div>
+                            </li>
+                            <li><i class="bi bi-clock"></i>
+                                <div><strong>Hours</strong><span>Mon - Sat, 11:00 - 20:00</span></div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-8 reveal from-right">
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label for="contactName">Full Name</label>
+                                    <input type="text" id="contactName" class="form-control" autocomplete="name">
+                                    <div class="invalid-feedback">Please enter your full name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactEmail">Email Address</label>
+                                    <input type="email" id="contactEmail" class="form-control" autocomplete="email">
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactSubject">Subject</label>
+                                    <input type="text" id="contactSubject" class="form-control">
+                                    <div class="invalid-feedback">Please enter a subject.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactMessage">Message</label>
+                                    <textarea id="contactMessage" class="form-control" rows="5"></textarea>
+                                    <div class="invalid-feedback">Your message needs at least 10 characters.</div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn-gold">Send Message</button>
+                                </div>
+                            </div>
+                            <p class="form-feedback" id="contactMsg" role="status"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand footer-brand" href="#home">
+                        <span class="logo-word">VÉRONA</span>
+                        <span class="logo-tag">THE ART OF FRAGRANCE</span>
+                    </a>
+                    <p class="footer-text">Luxury fragrances composed in small batches. Made to be worn, remembered and
+                        passed on.</p>
+                    <div class="social">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><i
+                                class="bi bi-tiktok"></i></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h4>Customer Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#contact">Shipping &amp; Delivery</a></li>
+                        <li><a href="#contact">Returns</a></li>
+                        <li><a href="#contact">Gift Orders</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="bi bi-geo-alt"></i> 24 Gulberg Boulevard, Lahore</li>
+                        <li><i class="bi bi-telephone"></i> +92 300 000 0000</li>
+                        <li><i class="bi bi-envelope"></i> hello@verona.example</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> VÉRONA. All rights reserved.</p>
+                <p>THE ART OF FRAGRANCE</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+    <div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartDrawer" aria-labelledby="cartTitle">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartTitle">Shopping Bag</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cartItems"></div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Total</span><strong id="cartTotal">Rs. 0</strong></div>
+            <button type="button" class="btn-gold w-100" id="checkoutBtn">Checkout</button>
+            <button type="button" class="clear-btn" id="clearCart">Clear bag</button>
+        </div>
+    </div>
+
+    <div class="modal fade" id="quickModal" tabindex="-1" aria-labelledby="qvName" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content quick-modal">
+                <button type="button" class="btn-close modal-x" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="row g-0">
+                    <div class="col-md-6 qv-media"><img id="qvImg" src="" alt=""></div>
+                    <div class="col-md-6 qv-info">
+                        <p class="cat" id="qvCat"></p>
+                        <h3 id="qvName"></h3>
+                        <div class="stars" id="qvStars"></div>
+                        <p class="price" id="qvPrice"></p>
+                        <p class="qv-desc" id="qvDesc"></p>
+                        <p class="qv-notes"><strong>Notes</strong><span id="qvNotes"></span></p>
+                        <button type="button" class="btn-gold" id="qvAdd">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-zone">
+        <div id="appToast" class="toast verona-toast" role="status" aria-live="polite" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body" id="toastBody"></div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+                    aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
